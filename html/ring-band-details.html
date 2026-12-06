@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ring Band Specifications</title>
+    <link rel="stylesheet" href="../css/design.css" />
+    <link rel="stylesheet" href="../css/mobile-version.css" />
+    <link rel="stylesheet" href="../css/design-buttons.css" />
+    <link rel="stylesheet" href="../css/custom-drop-down.css" />
+  </head>
+
+  <style>
+    .drop-down-area {
+      top: 25%;
+    }
+  </style>
+  <body>
+    <main>
+      <div class="main-frame">
+        <button
+          class="start-button"
+          id="start-button"
+          style="
+            position: absolute;
+            top: 5px;
+            left: 5px;
+            width: 200px;
+            height: 60px;
+            font-size: 30px;
+            padding: 0;
+            box-sizing: border-box;
+            z-index: 100;
+          "
+          onclick="window.location.href = './main-gemstone.html'"
+        >
+          Back
+        </button>
+
+        <!-- Style buttons -->
+        <div class="main-button-framing">
+          <div class="desktop-rings">
+            <h1 class="ring-context">
+              Ring Band Specifications
+              <span style="font-size: 40px">6/10</span>
+            </h1>
+
+            <div class="button-row">
+              <div class="drop-down-group">
+                <div class="custom-dropdown">
+                  <button class="drop-down" type="button">
+                    <span class="selected-option">Band Width</span>
+                    <span class="dropdown-arrow">▼</span>
+                  </button>
+
+                  <div class="dropdown-options">
+                    <div class="dropdown-option" data-value="1.5">1.5 mm</div>
+                    <div class="dropdown-option" data-value="1.75">1.75 mm</div>
+                    <div class="dropdown-option" data-value="2">2.0 mm</div>
+                    <div class="dropdown-option" data-value="2.25">2.25 mm</div>
+                    <div class="dropdown-option" data-value="2.5">
+                      2.5 mm <span>(Recomended)</span>
+                    </div>
+                    <div class="dropdown-option" data-value="2.75">2.75 mm</div>
+                    <div class="dropdown-option" data-value="3">3.0 mm</div>
+                    <div class="dropdown-option" data-value="3.5">3.5 mm</div>
+                    <div class="dropdown-option" data-value="4">4.0 mm</div>
+                    <div class="dropdown-option" data-value="4.5">4.5 mm</div>
+                    <div class="dropdown-option" data-value="5">5.0 mm</div>
+                    <div class="dropdown-option" data-value="6">6.0 mm</div>
+                    <div class="dropdown-option" data-value="7">7.0 mm</div>
+                    <div class="dropdown-option" data-value="8">8.0 mm</div>
+                  </div>
+                </div>
+                <button
+                  class="drop-down"
+                  id="start-button"
+                  onclick="window.location.href = './band-width-chart.html'"
+                >
+                  Band Width Chart
+                </button>
+              </div>
+              <div class="drop-down-group">
+                <div class="custom-dropdown">
+                  <button class="drop-down" type="button">
+                    <span class="selected-option">Band Thickness</span>
+                    <span class="dropdown-arrow">▼</span>
+                  </button>
+
+                  <div class="dropdown-options">
+                    <div class="dropdown-option" data-value="1.2">1.2 mm</div>
+                    <div class="dropdown-option" data-value="1.4">1.4 mm</div>
+                    <div class="dropdown-option" data-value="1.5">1.5 mm</div>
+                    <div class="dropdown-option" data-value="1.6">1.6 mm</div>
+                    <div class="dropdown-option" data-value="1.8">
+                      1.8 mm <span>(Recommended)</span>
+                    </div>
+                    <div class="dropdown-option" data-value="2">2.0 mm</div>
+                    <div class="dropdown-option" data-value="2.2">2.2 mm</div>
+                    <div class="dropdown-option" data-value="2.5">2.5 mm</div>
+                    <div class="dropdown-option" data-value="2.75">2.75 mm</div>
+                    <div class="dropdown-option" data-value="3">3.0 mm</div>
+                  </div>
+                </div>
+                <button
+                  class="drop-down"
+                  id="start-button"
+                  onclick="window.location.href = './band-width-chart.html'"
+                >
+                  Band Thickness Chart
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="mobile-rings">
+        <h1 class="ring-context">
+          Extra Specifications <span style="font-size: 30px">6/10</span>
+        </h1>
+      </div>
+
+      <script src="../scripts/drop-down-script.js"></script>
+    </main>
+  </body>
+</html>

@@ -169,7 +169,8 @@
               <img src="../images/plat-ring.png" alt="ring" class="images" />
               <button
                 class="buttons"
-                onclick="window.location.href = './main-gemstone.html'"
+                data-metal-type="Platinume"
+                onclick="selectMetal(this)"
               >
                 Select <br />
                 Platinume
@@ -261,6 +262,18 @@
 
         // Display first ring
         showRing(currentRing);
+      </script>
+
+      <script>
+        function selectMetal(button) {
+          const selectedMetal = button.dataset.metalType;
+
+          // Save the selected ring
+          localStorage.setItem("selectedMetal", selectedMetal);
+
+          // Move to the next page
+          window.location.href = "./main-gemstone.html";
+        }
       </script>
     </main>
   </body>

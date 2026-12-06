@@ -82,7 +82,7 @@
 .button-row {
   display: flex;
   justify-content: center;
-  align-items: center;
+  align-items: flex-start;
   gap: 40px;
   width: 100%;
 }
@@ -144,3 +144,50 @@
   -webkit-text-stroke: 3.5px white;
   paint-order: stroke fill;
 }
+
+/* .drop-down {
+  position: relative;
+  height: 100px;
+  max-height: 150px;
+  overflow-y: auto;
+  width: 250px;
+
+  padding: 12px 15px;
+
+  cursor: pointer;
+  font-size: 30px;
+  font-weight: bold;
+
+  border-radius: 15px;
+  border: none;
+  outline: none;
+
+  color: white;
+
+  background: linear-gradient(
+    15deg,
+    #880088,
+    #aa2068,
+    #cc3f47,
+    #de6f3d,
+    #f09f33,
+    #de6f3d,
+    #cc3f47,
+    #aa2068,
+    #880088
+  );
+
+  box-shadow: 0 10px 20px -10px rgba(0, 0, 0, 0.3);
+
+  transition: 0.3s ease;
+}
+
+.drop-down option {
+  background-color: #880088;
+  color: white;
+}
+
+.drop-down optgroup {
+  background-color: #660066;
+  color: white;
+} */

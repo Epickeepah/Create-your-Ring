@@ -1,0 +1,44 @@
+.text-output {
+  width: 500px;
+  min-height: 250px; /* was height: 250px */
+  background-color: #fea2a2;
+  border-radius: 25px;
+  overflow: hidden;
+}
+
+#manifest-output {
+  width: 100%;
+  min-height: 250px; /* was height: 100% */
+  box-sizing: border-box;
+  overflow: hidden; /* hides the scrollbar, since the box grows instead */
+  resize: none;
+
+  background-color: #fea2a2;
+  color: white;
+
+  border: none;
+  border-radius: 25px;
+
+  padding: 15px;
+
+  font-family: Consolas, "Courier New", monospace;
+  font-size: 30px;
+  line-height: 1.5;
+
+  outline: none;
+}
+
+#manifest-output::placeholder {
+  color: white;
+  opacity: 1;
+  font-size: 30px;
+}
+
+#manifest-output:placeholder-shown {
+  text-align: center;
+  padding-top: 102px; /* recalculated: (250 - 45) / 2, since your line is now 30px × 1.5 = 45px */
+}
+
+#manifest-output {
+  field-sizing: content;
+}

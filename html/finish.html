@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Metal Style</title>
+    <link rel="stylesheet" href="../css/design.css" />
+    <link rel="stylesheet" href="../css/mobile-version.css" />
+    <link rel="stylesheet" href="../css/design-buttons.css" />
+    <link rel="stylesheet" href="../css/text-output.css" />
+  </head>
+
+  <body>
+    <main>
+      <div class="main-frame">
+        <button
+          class="start-button"
+          id="start-button"
+          style="
+            position: absolute;
+            top: 5px;
+            left: 5px;
+            width: 200px;
+            height: 60px;
+            font-size: 30px;
+            padding: 0;
+            box-sizing: border-box;
+            z-index: 100;
+          "
+          onclick="window.location.href = './main-gemstone.html'"
+        >
+          Back
+        </button>
+
+        <!-- Style buttons -->
+        <div class="main-button-framing">
+          <div class="desktop-rings">
+            <div class="text-output">
+              <textarea
+                id="manifest-output"
+                readonly
+                placeholder="Loading..."
+              ></textarea>
+            </div>
+          </div>
+        </div>
+        <div class="mobile-rings">
+          <img
+            src="../images/diamond-moissanite-diff.png"
+            alt="image"
+            class="dmdp"
+          />
+        </div>
+      </div>
+    </main>
+    <script src="../scripts/css-animations.js"></script>
+    <script src="../scripts/create-promt.js"></script>
+    <script>
+      const output = document.getElementById("manifest-output");
+      const stopLoading = loadingAnimation(output);
+    </script>
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        const output = document.getElementById("manifest-output");
+
+        // Generate the prompt automatically
+        const prompt = createPromtSmall();
+
+        // Display it in the textarea
+        output.value = prompt;
+
+        // Run your loading animation
+        const stopLoading = loadingAnimation(output);
+      });
+    </script>
+  </body>
+</html>

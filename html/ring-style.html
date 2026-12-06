@@ -50,7 +50,8 @@
 
                 <button
                   class="buttons"
-                  onclick="window.location.href = './metal-and-finish.html'"
+                  data-ring-type="Engagement Ring"
+                  onclick="selectRing(this)"
                 >
                   Select<br />
                   Engagement Ring
@@ -65,7 +66,8 @@
                 />
                 <button
                   class="buttons"
-                  onclick="window.location.href = './metal-and-finish.html'"
+                  data-ring-type="Wedding Band"
+                  onclick="selectRing(this)"
                 >
                   Select <br />
                   Wedding Band
@@ -80,7 +82,8 @@
                 />
                 <button
                   class="buttons"
-                  onclick="window.location.href = './metal-and-finish.html'"
+                  data-ring-type="Promis Ring"
+                  onclick="selectRing(this)"
                 >
                   Select <br />
                   Promise Ring
@@ -115,7 +118,8 @@
               />
               <button
                 class="buttons"
-                onclick="window.location.href = './metal-and-finish.html'"
+                data-ring-type="Engagement Ring"
+                onclick="selectRing(this)"
               >
                 Select<br />
                 Engagement Ring
@@ -130,7 +134,8 @@
               />
               <button
                 class="buttons"
-                onclick="window.location.href = './metal-and-finish.html'"
+                data-ring-type="Wedding Band"
+                onclick="selectRing(this)"
               >
                 Select<br />
                 Wedding Band
@@ -145,7 +150,8 @@
               />
               <button
                 class="buttons"
-                onclick="window.location.href = './metal-and-finish.html'"
+                data-ring-type="Promis Ring"
+                onclick="selectRing(this)"
               >
                 Select<br />
                 Promise Ring
@@ -238,6 +244,18 @@
 
         // Display first ring
         showRing(currentRing);
+      </script>
+
+      <script>
+        function selectRing(button) {
+          const selectedRing = button.dataset.ringType;
+
+          // Save the selected ring
+          localStorage.setItem("selectedRing", selectedRing);
+
+          // Move to the next page
+          window.location.href = "./metal-and-finish.html";
+        }
       </script>
     </main>
   </body>
