@@ -79,35 +79,46 @@
         <h1 class="ring-context">
           More Detials or Skip <span style="font-size: 40px">6/10</span>
         </h1>
-        <div class="button-row">
-          <div class="button-frame">
-            <img
-              src="../images/skip-ring.png"
-              alt="ring"
-              class="images"
-              style="transform: scale(1.3)"
-            />
-            <button
-              class="buttons"
-              onclick="window.location.href = './finish.html'"
-            >
-              Skip To Finish
-            </button>
-          </div>
+        <div class="mobile-carousel">
+          <!-- Previous arrow -->
+          <button
+            class="carousel-arrow"
+            id="previous-ring"
+            aria-label="Previous ring"
+          >
+            &#10094;
+          </button>
 
-          <div class="button-frame">
-            <img
-              src="../images/more-details.png"
-              alt="ring"
-              class="images"
-              style="transform: scale(1.8)"
-            />
-            <button
-              class="buttons"
-              onclick="window.location.href = './metal-and-finish.html'"
-            >
-              Customize More Details
-            </button>
+          <div class="button-row" id="ring-options">
+            <div class="button-frame">
+              <img
+                src="../images/skip-ring.png"
+                alt="ring"
+                class="images"
+                style="transform: scale(1.3)"
+              />
+              <button
+                class="buttons"
+                onclick="window.location.href = './finish.html'"
+              >
+                Skip To Finish
+              </button>
+            </div>
+
+            <div class="button-frame">
+              <img
+                src="../images/more-details.png"
+                alt="ring"
+                class="images"
+                style="transform: scale(1.8)"
+              />
+              <button
+                class="buttons"
+                onclick="window.location.href = './metal-and-finish.html'"
+              >
+                Customize More Details
+              </button>
+            </div>
           </div>
 
           <!-- Next arrow -->

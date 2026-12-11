@@ -6,7 +6,8 @@
   overflow: hidden;
 }
 
-#manifest-output {
+#ring-promt-output-desktop,
+#ring-promt-output-mobile {
   width: 100%;
   min-height: 250px; /* was height: 100% */
   box-sizing: border-box;
@@ -28,17 +29,20 @@
   outline: none;
 }
 
-#manifest-output::placeholder {
+#ring-promt-output-desktop::placeholder,
+#ring-promt-output-mobile::placeholder {
   color: white;
   opacity: 1;
   font-size: 30px;
 }
 
-#manifest-output:placeholder-shown {
+#ring-promt-output-desktop:placeholder-shown,
+#ring-promt-output-mobile:placeholder-shown {
   text-align: center;
   padding-top: 102px; /* recalculated: (250 - 45) / 2, since your line is now 30px × 1.5 = 45px */
 }
 
-#manifest-output {
+#ring-promt-output-desktop,
+#ring-promt-output-mobile {
   field-sizing: content;
 }

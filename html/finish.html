@@ -37,7 +37,8 @@
           <div class="desktop-rings">
             <div class="text-output">
               <textarea
-                id="manifest-output"
+                id="ring-promt-output-desktop"
+                class="ring-promt-output"
                 readonly
                 placeholder="Loading..."
               ></textarea>
@@ -45,32 +46,29 @@
           </div>
         </div>
         <div class="mobile-rings">
-          <img
-            src="../images/diamond-moissanite-diff.png"
-            alt="image"
-            class="dmdp"
-          />
+          <div class="text-output">
+            <textarea
+              id="ring-promt-output-mobile"
+              class="ring-promt-output"
+              readonly
+              placeholder="Loading..."
+            ></textarea>
+          </div>
         </div>
       </div>
     </main>
     <script src="../scripts/css-animations.js"></script>
     <script src="../scripts/create-promt.js"></script>
     <script>
-      const output = document.getElementById("manifest-output");
-      const stopLoading = loadingAnimation(output);
-    </script>
-    <script>
       document.addEventListener("DOMContentLoaded", () => {
-        const output = document.getElementById("manifest-output");
+        const outputs = document.querySelectorAll(".ring-promt-output");
 
-        // Generate the prompt automatically
+        const stops = [...outputs].map((o) => loadingAnimation(o));
+
         const prompt = createPromtSmall();
 
-        // Display it in the textarea
-        output.value = prompt;
-
-        // Run your loading animation
-        const stopLoading = loadingAnimation(output);
+        stops.forEach((stop) => stop && stop()); // stop animations first
+        outputs.forEach((o) => (o.value = prompt));
       });
     </script>
   </body>
